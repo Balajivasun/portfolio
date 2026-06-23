@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balajivasun M | AI & Data Science Engineer</title>
+  <meta name="description" content="Portfolio of Balajivasun M, an aspiring AI & Data Science engineer specializing in machine learning, autonomous agents, and Java/Python development.">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo">
+        <span class="logo-accent">B</span>alajivasun
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-cta-btn" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Hire Me</button>
+      </div>
+      <div class="menu-toggle" id="mobile-menu">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-subtitle">Do You Know Me?</span>
+        <h1 class="hero-title"> I'm <span class="highlight-text">Balajivasun </span></h1>
+        <h2 class="hero-typewriter">
+          <span class="typewriter-text" id="typewriter"></span><span class="typewriter-cursor">|</span>
+        </h2>
+        <p class="hero-description">
+          Aspiring AI & Data Science engineer skilled in Java, Python, and machine learning. Passionate about building intelligent, scalable, and autonomous systems. Focused on combining visual tech logic with robust algorithms to solve real-world problems.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">Contact me</a>
+          <a href="#portfolio" class="btn btn-secondary">Explore Work</a>
+        </div>
+      </div>
+
+      <!-- Doctor Strange Visual Orbit Container -->
+      <div class="hero-visual-wrapper">
+        <div class="portal-container">
+          <!-- Canvas for magic rings and particles -->
+          <canvas id="portal-canvas"></canvas>
+          
+          <!-- Orbit Container for 3D orbiting tech logos -->
+          <div class="orbit-logos-container" id="orbit-logos">
+            <div class="orbit-item" data-tech="Java">
+              <i class="fa-brands fa-java" style="color: #F89820;"></i>
+            </div>
+            <div class="orbit-item" data-tech="Python">
+              <i class="fa-brands fa-python" style="color: #3776AB;"></i>
+            </div>
+            <div class="orbit-item" data-tech="JavaScript">
+              <i class="fa-brands fa-js" style="color: #F7DF1E;"></i>
+            </div>
+            <div class="orbit-item" data-tech="React">
+              <i class="fa-brands fa-react" style="color: #61DAFB;"></i>
+            </div>
+            <div class="orbit-item" data-tech="Node.js">
+              <i class="fa-brands fa-node-js" style="color: #339933;"></i>
+            </div>
+            <div class="orbit-item" data-tech="TypeScript">
+              <span class="icon-text" style="color: #3178C6; font-weight: 800; font-family: 'Outfit', sans-serif;">TS</span>
+            </div>
+            <div class="orbit-item" data-tech="MySQL">
+              <i class="fa-solid fa-database" style="color: #00758F;"></i>
+            </div>
+            <div class="orbit-item" data-tech="HTML5">
+              <i class="fa-brands fa-html5" style="color: #E34F26;"></i>
+            </div>
+            <div class="orbit-item" data-tech="CSS3">
+              <i class="fa-brands fa-css3-alt" style="color: #1572B6;"></i>
+            </div>
+            <div class="orbit-item" data-tech="Git">
+              <i class="fa-brands fa-git-alt" style="color: #F05032;"></i>
+            </div>
+          </div>
+
+          <!-- The Avatar Container -->
+          <div class="avatar-ring-outer">
+            <div class="avatar-ring-inner">
+              <div class="avatar-img-container">
+                <img src="balajiii.jpg" alt="Balajivasun M portrait" class="avatar-img">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">The AI Sorcerer</h2>
+        <div class="title-divider"></div>
+        <p class="section-subtitle">Combining machine learning architectures with core object-oriented software engineering</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-stats-card glass-card">
+          <div class="stat-item">
+            <span class="stat-number" data-target="8">0</span><span class="stat-plus">.0</span>
+            <span class="stat-label">B.Tech College CGPA</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="5">0</span><span class="stat-plus"></span>
+            <span class="stat-label">GitHub Repositories</span>
+          </div>
+        </div>
+
+        <div class="about-text-card glass-card">
+          <h3>Professional Objective</h3>
+          <p>
+            I am a student of Bachelor of Technology in Artificial Intelligence & Data Science at V S B College of Engineering (Class of 2023-2027). Skilled in Java, Python, and machine learning, I focus on designing intelligent, autonomous, and scalable real-world software solutions.
+          </p>
+          <p>
+            During my AI Internship at Infosys Springboard, I designed autonomous learning agents using checkpoint validation and the Feynman learning method, improving knowledge retention pipelines. I am dedicated to continuous adaptive learning and architectural system quality.
+          </p>
+          <div class="about-details">
+            <div class="detail-row">
+              <strong>Name:</strong> <span>Balajivasun M</span>
+            </div>
+            <div class="detail-row">
+              <strong>Email:</strong> <span>balajivasun@gmail.com</span>
+            </div>
+            <div class="detail-row">
+              <strong>Location:</strong> <span>Karur, Tamil Nadu, India</span>
+            </div>
+            <div class="detail-row">
+              <strong>College:</strong> <span>V S B College of Engineering</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Commanded Arsenal</h2>
+        <div class="title-divider"></div>
+        <p class="section-subtitle">Languages, technologies, and academic milestones I command</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Technical Core -->
+        <div class="skill-card glass-card" data-glow-color="#ff7b00">
+          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Technical Skills</h3>
+          <p>Proficient in OOP design paradigms, machine learning scripts, and relational database systems.</p>
+          <ul class="skill-list">
+            <li>Programming: Java, Python <span class="percentage">88%</span></li>
+            <li>Database: MySQL <span class="percentage">82%</span></li>
+            <li>Web Tech: HTML5 / CSS3 <span class="percentage">80%</span></li>
+            <li>Other: Data Structures <span class="percentage">78%</span></li>
+          </ul>
+        </div>
+
+        <!-- Academic Certifications -->
+        <div class="skill-card glass-card" data-glow-color="#ffb700">
+          <div class="skill-icon"><i class="fa-solid fa-award"></i></div>
+          <h3>Certified Credentials</h3>
+          <p>Successfully completed formal courses and external certifications to expand my scope.</p>
+          <ul class="skill-list">
+            <li>NPTEL Java Programming <span class="percentage">92%</span></li>
+            <li>NPTEL Python for Data Science <span class="percentage">76%</span></li>
+            <li>Cisco Introduction to IoT <span class="percentage">Certified</span></li>
+            <li>Board Infinity Data Science <span class="percentage">Certified</span></li>
+          </ul>
+        </div>
+
+        <!-- Professional Competence -->
+        <div class="skill-card glass-card" data-glow-color="#3776ab">
+          <div class="skill-icon"><i class="fa-solid fa-users-gear"></i></div>
+          <h3>Professional Qualities</h3>
+          <p>Trained and certified by Infosys Springboard in Artificial Intelligence and Java Programming.</p>
+          <ul class="skill-list">
+            <li>Infosys Springboard AI <span class="percentage">Completed</span></li>
+            <li>Infosys Springboard Java <span class="percentage">Completed</span></li>
+            <li>Communication & Collaboration <span class="percentage">Excellent</span></li>
+            <li>Problem Solving & Time Mgmt <span class="percentage">Strong</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Created Realities</h2>
+        <div class="title-divider"></div>
+        <p class="section-subtitle">A collection of open-source project repositories hosted on my GitHub profile</p>
+      </div>
+
+      <!-- Project Grid -->
+      <div class="portfolio-grid" id="portfolio-grid">
+        
+        <!-- Project 1: AutoRoute-Intelligence -->
+        <div class="portfolio-item glass-card" data-category="ai" data-id="1">
+          <div class="portfolio-image-wrapper">
+            <div class="portfolio-img-placeholder" style="background: linear-gradient(135deg, #1e3a8a, #3b82f6);">
+              <div class="inner-icon"><i class="fa-solid fa-route"></i></div>
+            </div>
+            <div class="portfolio-overlay">
+              <span class="view-details">See Magic</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">AI & Optimization</span>
+            <h3>AutoRoute Intelligence</h3>
+            <p>An intelligent route optimization engine designed to automate logistics coordinates and routing paths.</p>
+          </div>
+        </div>
+
+        <!-- Project 2: AI-learning-agent- -->
+        <div class="portfolio-item glass-card" data-category="agents" data-id="2">
+          <div class="portfolio-image-wrapper">
+            <div class="portfolio-img-placeholder" style="background: linear-gradient(135deg, #581c87, #8b5cf6);">
+              <div class="inner-icon"><i class="fa-solid fa-robot"></i></div>
+            </div>
+            <div class="portfolio-overlay">
+              <span class="view-details">See Magic</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Autonomous Agents</span>
+            <h3>AI Learning Agent</h3>
+            <p>An autonomous learning bot mapping checkpoint verification workflows and Feynman techniques.</p>
+          </div>
+        </div>
+
+        <!-- Project 3: ai-anti-corruption-engine -->
+        <div class="portfolio-item glass-card" data-category="ai" data-id="3">
+          <div class="portfolio-image-wrapper">
+            <div class="portfolio-img-placeholder" style="background: linear-gradient(135deg, #15803d, #22c55e);">
+              <div class="inner-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            </div>
+            <div class="portfolio-overlay">
+              <span class="view-details">See Magic</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Audit & Verification</span>
+            <h3>AI Anti-Corruption Engine</h3>
+            <p>An ML audit system verifying document trails to detect anomalies and corruption patterns.</p>
+          </div>
+        </div>
+
+        <!-- Project 4: endee -->
+        <div class="portfolio-item glass-card" data-category="tools" data-id="4">
+          <div class="portfolio-image-wrapper">
+            <div class="portfolio-img-placeholder" style="background: linear-gradient(135deg, #b91c1c, #ef4444);">
+              <div class="inner-icon"><i class="fa-solid fa-feather"></i></div>
+            </div>
+            <div class="portfolio-overlay">
+              <span class="view-details">See Magic</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Web & Tools</span>
+            <h3>Endee Vector DB</h3>
+            <p>A modular system and developer tool designed to optimize full-stack middleware logic flows.</p>
+          </div>
+        </div>
+
+        <!-- Project 5: ET-Alpha-Swarm -->
+        <div class="portfolio-item glass-card" data-category="agents" data-id="5">
+          <div class="portfolio-image-wrapper">
+            <div class="portfolio-img-placeholder" style="background: linear-gradient(135deg, #0f172a, #475569);">
+              <div class="inner-icon"><i class="fa-solid fa-circle-nodes"></i></div>
+            </div>
+            <div class="portfolio-overlay">
+              <span class="view-details">See Magic</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Swarm Intelligence</span>
+            <h3>ET-Alpha Swarm</h3>
+            <p>A decentralized swarm intelligence simulator charting agent coordinates and cooperative behavior.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Modal -->
+  <div class="project-modal" id="project-modal">
+    <div class="modal-backdrop" id="modal-close-backdrop"></div>
+    <div class="modal-content glass-card">
+      <button class="modal-close" id="modal-close-btn">&times;</button>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Dynamically filled in JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Timeline Section -->
+  <section id="timeline" class="timeline-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">The Chronology</h2>
+        <div class="title-divider"></div>
+        <p class="section-subtitle">Academic milestones, internships, and professional checkpoints</p>
+      </div>
+
+      <div class="timeline-container">
+        <div class="timeline-line"></div>
+        
+        <!-- Timeline Item 1: Infosys Internship -->
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">12/2025 - 02/2026</span>
+            <h3>AI Internship Trainee</h3>
+            <span class="timeline-company">Infosys Springboard</span>
+            <p>Developed an autonomous learning agent using checkpoint verification and the Feynman learning method to improve knowledge retention workflows. Implemented validation pipelines and checked program milestones.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2: College -->
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2023 - 2027</span>
+            <h3>Bachelor of Technology - AI & DS</h3>
+            <span class="timeline-company">V S B College of Engineering</span>
+            <p>Actively pursuing B.Tech in Artificial Intelligence & Data Science. Maintaining a strong academic performance with a current CGPA of 8.0/10.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3: HSC -->
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2022 - 2023</span>
+            <h3>Higher Secondary Course (HSC)</h3>
+            <span class="timeline-company">Malar Matric Higher Sec School</span>
+            <p>Completed higher secondary education in Karur, Tamil Nadu with a score of 79% in the science and math stream.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 4: SSLC -->
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2021 - 2022</span>
+            <h3>Secondary School Leaving Certificate (SSLC)</h3>
+            <span class="timeline-company">Malar Matric Higher Sec School</span>
+            <p>Completed secondary school education with consistent academic records in Karur, Tamil Nadu.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="contact-bg-sparks"></div>
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Open Portal</h2>
+        <div class="title-divider"></div>
+        <p class="section-subtitle">Let's connect and build something magical together</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-panel glass-card">
+          <h3>Get In Touch</h3>
+          <p>If you have any job opportunities, internships, project reviews, or just want to talk about machine learning or Java pipelines, feel free to send a message!</p>
+          
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="info-text">
+                <span class="info-label">Email</span>
+                <a href="mailto:balajivasun@gmail.com" class="info-value">balajivasun@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="info-text">
+                <span class="info-label">Phone</span>
+                <span class="info-value">+91 93421 15477</span>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="info-text">
+                <span class="info-label">Location</span>
+                <span class="info-value">Karur, Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/balajivasun-m-2714092a5" class="social-icon" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/Balajivasun" class="social-icon" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-form-panel glass-card">
+          <form id="contact-form" onsubmit="event.preventDefault(); alert('Message sent through the portal! (Simulated)'); this.reset();">
+            <div class="form-group">
+              <input type="text" id="form-name" required placeholder=" ">
+              <label for="form-name">Your Name</label>
+              <span class="bar"></span>
+            </div>
+            <div class="form-group">
+              <input type="email" id="form-email" required placeholder=" ">
+              <label for="form-email">Your Email</label>
+              <span class="bar"></span>
+            </div>
+            <div class="form-group">
+              <input type="text" id="form-subject" required placeholder=" ">
+              <label for="form-subject">Subject</label>
+              <span class="bar"></span>
+            </div>
+            <div class="form-group">
+              <textarea id="form-message" required rows="5" placeholder=" "></textarea>
+              <label for="form-message">Your Message</label>
+              <span class="bar"></span>
+            </div>
+            <button type="submit" class="btn btn-primary submit-btn">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <a href="#" class="footer-logo"><span class="logo-accent">B</span>alajivasun</a>
+        <p>Combining visual technology elements with robust core machine learning algorithms.</p>
+      </div>
+      <div class="footer-right">
+        <p>&copy; 2026 Balajivasun M. All rights reserved.</p>
+        <p class="footer-note">Handcrafted with magic &amp; clean code.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
